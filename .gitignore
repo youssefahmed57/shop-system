@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+server/dist/
+runtime/
+*.log
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+.DS_Store
+Thumbs.db

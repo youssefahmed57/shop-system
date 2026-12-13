@@ -1,0 +1,21 @@
+{
+  "name": "shop-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic RTL Shop Management System (نظام إدارة المحل والماكينات والسلف)",
+  "scripts": {
+    "server:dev": "npm --prefix server run dev",
+    "server:build": "npm --prefix server run build",
+    "server:start": "npm --prefix server start",
+    "client:dev": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "client:preview": "npm --prefix client run preview",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "test": "npm --prefix server test",
+    "start": "npm --prefix server start"
+  },
+  "keywords": ["shop-management", "arabic", "rtl", "pos", "machines", "loans"],
+  "author": "",
+  "license": "ISC"
+}
